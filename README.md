@@ -1,9 +1,9 @@
 <h1 align="center">
   <br>
-  <img src="https://github.com/ItsAkshatSh/DoomDeck/blob/main/assets/doomdeck-banner.png?raw=true" width=90%>
+  <img src="https://raw.githubusercontent.com/ItsAkshatSh/DoomsDeck/refs/heads/main/assets/Dooms.png" width=90%>
   <br>
   <br>
-  Glyph
+  Doom's Deck
   <br>
 </h1>
 <div align="center">
