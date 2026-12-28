@@ -27,7 +27,7 @@ I wanted to design a simple, fully custom cyberdeck of my own, with its own powe
 
 ## Schematic
 <div align="Center">
-<img width="60%" height="60%" alt="image" src="https://github.com/ItsAkshatSh/DoomDeck/blob/main/assets/SCH.png?raw=true" />
+<img width="60%" height="60%" alt="image" src="https://github.com/ItsAkshatSh/DoomsDeck/blob/main/assets/SCH-IMG.png?raw=true" />
 </div>
 
 ## PCB
